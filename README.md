@@ -25,6 +25,8 @@ The code below is written by me and not auto-generated.
 - `linear_audio_array_python/array.py` or `realtime_data.py`
 - `Core/Src/main.c`
 
+![Hardware closeup](array.jpg)
+
 See `demo.mp4` for some royalty-free Chopin.
 
 Or here: <https://youtube.com/shorts/ABU_oXv5kYQ>
