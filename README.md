@@ -27,6 +27,8 @@ The code below is written by me and not auto-generated.
 
 See `demo.mp4` for some royalty-free Chopin.
 
+Or here: <https://youtube.com/shorts/ABU_oXv5kYQ>
+
 ## Features
 
 - Real-time acquisition from four MEMS microphones.
