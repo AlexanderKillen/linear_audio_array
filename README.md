@@ -42,22 +42,7 @@ See `demo.mp4` for some royalty-free Chopin.
 
 ## Architecture
 
-MEMS microphones
-        │
-        ▼
- STM32
- DFSDM + DMA
-        │
-        ▼
- Ring buffer
-        │
-        ▼
- USB CDC
-        │
-        ▼
- Python
- ├── WAV recorder
- └── Real-time direction estimator
+MEMS -> DFSDM+DMA -> DMA buffers -> Ring buffer -> Audio task -> USB -> Python
 
 ## Technologies
 
