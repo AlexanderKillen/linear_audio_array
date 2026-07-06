@@ -1,4 +1,4 @@
-# Linear Audio Array
+# Linear Microphone Array
 
 A real-time sound localization system built around an STM32H7 and an
 eight-channel MEMS microphone array.
